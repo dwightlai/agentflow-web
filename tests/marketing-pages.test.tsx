@@ -1,0 +1,68 @@
+import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import { App } from "../src/app/App";
+
+function renderAt(path: string) {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <App />
+    </MemoryRouter>
+  );
+}
+
+describe("marketing routes", () => {
+  it("positions AIFlow as an enterprise AI application platform", () => {
+    renderAt("/");
+
+    expect(
+      screen.getByRole("heading", { name: "构建并运营企业 AI 应用" })
+    ).toBeVisible();
+    expect(screen.getByText("AIFlow", { selector: ".hero-product" })).toBeVisible();
+    expect(screen.getByRole("link", { name: "开始演示" })).toHaveAttribute(
+      "href",
+      "/demo"
+    );
+  });
+
+  it("presents the full platform capability set", () => {
+    renderAt("/capabilities");
+
+    expect(screen.getByRole("heading", { name: "产品能力" })).toBeVisible();
+    for (const name of [
+      "企业知识库",
+      "AI 工作流",
+      "业务智能体",
+      "模型管理",
+      "连接器与 API",
+      "治理与审计"
+    ]) {
+      expect(screen.getByRole("heading", { name })).toBeVisible();
+    }
+  });
+
+  it("keeps smart research as a secondary solution case", () => {
+    renderAt("/solutions");
+
+    expect(screen.getByRole("heading", { name: "解决方案" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: "档案智能编研" })).toBeVisible();
+    expect(
+      screen.queryByRole("link", { name: "智能编研" })
+    ).not.toBeInTheDocument();
+  });
+
+  it("documents the enterprise technology foundation", () => {
+    renderAt("/technology");
+
+    expect(screen.getByRole("heading", { name: "技术架构" })).toBeVisible();
+    for (const text of [
+      "React / Vite",
+      "Java / Spring",
+      "PostgreSQL / 达梦",
+      "OpenAPI",
+      "私有化部署",
+      "授权与审计"
+    ]) {
+      expect(screen.getByText(text)).toBeVisible();
+    }
+  });
+});
