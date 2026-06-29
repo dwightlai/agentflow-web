@@ -249,6 +249,10 @@ button {
   font-size: 12px;
 }
 
+.next-section-cue {
+  display: none;
+}
+
 .home-hero {
   min-height: calc(100vh - 250px);
   max-height: 680px;
@@ -1005,15 +1009,19 @@ button {
   }
 
   .hero-copy h1 {
-    font-size: 40px;
+    font-size: 34px;
+    line-height: 1.1;
   }
 
   .home-hero {
-    max-height: calc(100svh - 220px);
+    flex-direction: column;
+    align-items: stretch;
+    max-height: none;
+    overflow: visible;
   }
 
   .hero-lead {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .hero-facts {
@@ -1032,50 +1040,106 @@ button {
   }
 
   .window-body {
-    grid-template-columns: 30px 1fr;
-    min-height: 155px;
+    grid-template-columns: 24px 1fr;
+    min-height: 110px;
+  }
+
+  .window-bar {
+    height: 32px;
+    padding-inline: 10px;
+  }
+
+  .window-body aside {
+    gap: 9px;
+    padding-top: 12px;
+  }
+
+  .window-body aside i {
+    width: 13px;
   }
 
   .flow-node {
-    width: 104px;
-    grid-template-columns: 22px 1fr;
-    padding: 7px;
+    width: 92px;
+    grid-template-columns: 18px 1fr;
+    gap: 0 5px;
+    padding: 5px;
   }
 
-  .node-start { top: 16px; left: 2%; }
-  .node-knowledge { top: 68px; left: 31%; }
-  .node-model { top: 16px; right: 1%; }
+  .flow-node svg {
+    width: 15px;
+  }
 
-  .line-one { top: 51px; }
-  .line-two { top: 87px; }
+  .flow-node span {
+    font-size: 10px;
+  }
+
+  .flow-node small {
+    margin-top: 1px;
+    font-size: 7px;
+  }
+
+  .node-start { top: 8px; left: 2%; }
+  .node-knowledge { top: 48px; left: 32%; }
+  .node-model { top: 8px; right: 1%; }
+
+  .line-one { top: 35px; }
+  .line-two { top: 61px; }
 
   .run-status {
     right: 3%;
-    bottom: 10px;
+    bottom: 4px;
     left: 3%;
-    padding: 7px 9px;
+    padding: 4px 7px;
+    font-size: 8px;
   }
 
   .hero-grid {
-    gap: 20px;
-    padding-block: 24px 16px;
+    gap: 12px;
+    padding-block: 14px 8px;
   }
 
   .hero-copy .hero-product {
-    margin-bottom: 12px;
+    margin-bottom: 6px;
+    font-size: 17px;
   }
 
   .hero-lead {
-    margin-top: 18px;
-    line-height: 1.7;
+    margin-top: 10px;
+    line-height: 1.55;
   }
 
   .hero-actions {
-    margin-top: 24px;
+    margin-top: 14px;
+  }
+
+  .hero-actions .button {
+    min-height: 40px;
+    padding-inline: 14px;
   }
 
   .hero-facts {
-    margin-top: 26px;
+    margin-top: 16px;
+  }
+
+  .hero-facts dd {
+    font-size: 11px;
+  }
+
+  .next-section-cue {
+    display: flex;
+    min-height: 36px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-top: 1px solid var(--line);
+    color: var(--brand);
+    background: var(--brand-soft);
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  .next-section-cue svg {
+    width: 14px;
   }
 
   .page-intro {
@@ -1091,7 +1155,7 @@ button {
   .product-proof,
   .case-band,
   .trust-band {
-    padding-block: 68px;
+    padding-block: 52px;
   }
 
   .proof-grid {

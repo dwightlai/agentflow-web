@@ -1,4 +1,4 @@
-import { ArrowRight, Boxes, Braces, Database, GitBranch, ShieldCheck } from "lucide-react";
+import { ArrowDown, ArrowRight, Boxes, Braces, Database, GitBranch, ShieldCheck } from "lucide-react";
 import { Link } from "react-router-dom";
 import { capabilities } from "../content/site-content";
 import { ProductMedia } from "../shared/ProductMedia";
@@ -45,9 +45,12 @@ export function HomePage() {
             </div>
           </div>
         </div>
+        <a className="next-section-cue" data-testid="next-section-cue" href="#capabilities">
+          继续查看平台能力 <ArrowDown aria-hidden="true" />
+        </a>
       </section>
 
-      <section className="capability-preview">
+      <section className="capability-preview" id="capabilities">
         <div className="section-inner">
           <div className="section-heading">
             <p className="eyebrow">PLATFORM FOUNDATION</p>
