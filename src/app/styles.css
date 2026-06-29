@@ -250,8 +250,8 @@ button {
 }
 
 .home-hero {
-  min-height: calc(100vh - 68px);
-  max-height: 820px;
+  min-height: calc(100vh - 250px);
+  max-height: 680px;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -925,7 +925,7 @@ button {
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 50px;
-    padding-block: 64px;
+    padding-block: 44px;
   }
 
   .hero-product-view {
@@ -1005,7 +1005,7 @@ button {
   }
 
   .hero-copy h1 {
-    font-size: 42px;
+    font-size: 40px;
   }
 
   .hero-lead {
@@ -1028,19 +1028,51 @@ button {
   }
 
   .window-body {
-    grid-template-columns: 38px 1fr;
-    min-height: 310px;
+    grid-template-columns: 30px 1fr;
+    min-height: 205px;
   }
 
   .flow-node {
-    width: 115px;
+    width: 104px;
     grid-template-columns: 22px 1fr;
-    padding: 9px;
+    padding: 7px;
   }
 
-  .node-start { left: 3%; }
-  .node-knowledge { left: 32%; }
-  .node-model { right: 2%; }
+  .node-start { top: 28px; left: 2%; }
+  .node-knowledge { top: 100px; left: 31%; }
+  .node-model { top: 28px; right: 1%; }
+
+  .line-one { top: 70px; }
+  .line-two { top: 119px; }
+
+  .run-status {
+    right: 3%;
+    bottom: 10px;
+    left: 3%;
+    padding: 7px 9px;
+  }
+
+  .hero-grid {
+    gap: 30px;
+    padding-block: 34px 28px;
+  }
+
+  .hero-copy .hero-product {
+    margin-bottom: 12px;
+  }
+
+  .hero-lead {
+    margin-top: 18px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    margin-top: 24px;
+  }
+
+  .hero-facts {
+    margin-top: 26px;
+  }
 
   .page-intro {
     padding-top: 64px;
