@@ -3,7 +3,6 @@ import express from "express";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
-const app = express();
 const port = Number(process.env.PORT ?? 4173);
 const rootDirectory = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -11,12 +10,34 @@ const rootDirectory = path.resolve(
 );
 const distributionDirectory = path.join(rootDirectory, "dist");
 
-app.use(express.json());
-app.use(express.static(distributionDirectory));
-app.get("*", (_request, response) => {
-  response.sendFile(path.join(distributionDirectory, "index.html"));
-});
+export function createApp(staticDirectory = distributionDirectory) {
+  const app = express();
 
-app.listen(port, () => {
-  console.log(`AIFlow website listening on http://127.0.0.1:${port}`);
-});
+  app.use(express.json());
+  app.use(express.static(staticDirectory));
+  app.get("*", (request, response, next) => {
+    const acceptsHtml = request.accepts("html");
+    const isApiRoute =
+      request.path === "/api" || request.path.startsWith("/api/");
+    const hasFileExtension = path.extname(request.path) !== "";
+
+    if (!acceptsHtml || isApiRoute || hasFileExtension) {
+      next();
+      return;
+    }
+
+    response.sendFile(path.join(staticDirectory, "index.html"));
+  });
+
+  return app;
+}
+
+const isMainModule =
+  process.argv[1] !== undefined &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  createApp().listen(port, () => {
+    console.log(`AIFlow website listening on http://127.0.0.1:${port}`);
+  });
+}
