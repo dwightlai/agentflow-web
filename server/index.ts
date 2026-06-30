@@ -2,6 +2,7 @@ import "dotenv/config";
 import express from "express";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { createProductBridge } from "./product-bridge";
 
 const port = Number(process.env.PORT ?? 4173);
 const rootDirectory = path.resolve(
@@ -14,6 +15,7 @@ export function createApp(staticDirectory = distributionDirectory) {
   const app = express();
 
   app.use(express.json());
+  app.use("/api/product", createProductBridge());
   app.use(express.static(staticDirectory));
   app.get("*", (request, response, next) => {
     const acceptsHtml = request.accepts("html");

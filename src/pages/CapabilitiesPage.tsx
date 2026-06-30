@@ -1,4 +1,5 @@
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
 import { capabilities } from "../content/site-content";
 import { ProductMedia } from "../shared/ProductMedia";
 
@@ -18,9 +19,9 @@ export function CapabilitiesPage() {
               <h2>{item.name}</h2>
               <p>{item.summary}</p>
               <strong>{item.proof}</strong>
-              <a href={`/docs/capabilities/${item.slug}`}>
+              <Link to={`/docs/capabilities/${item.slug}`}>
                 了解工作方式 <ArrowUpRight aria-hidden="true" />
-              </a>
+              </Link>
             </div>
             {index < 3 ? (
               <ProductMedia

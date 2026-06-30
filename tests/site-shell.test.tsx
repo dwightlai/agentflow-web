@@ -1,5 +1,6 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
+import { App } from "../src/app/App";
 import { ProductMedia } from "../src/shared/ProductMedia";
 import { SiteShell } from "../src/shared/SiteShell";
 
@@ -14,6 +15,10 @@ function renderShell() {
 }
 
 describe("SiteShell", () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+  });
+
   it("shows the primary navigation, skip link, demo action, and footer", () => {
     renderShell();
 
@@ -37,6 +42,32 @@ describe("SiteShell", () => {
     fireEvent.click(toggle);
     expect(toggle).toHaveAttribute("aria-expanded", "true");
     expect(toggle).toHaveAccessibleName("关闭主菜单");
+  });
+
+  it("uses the guarded server bridge for product launch", () => {
+    renderShell();
+
+    expect(screen.getByRole("button", { name: "进入真实产品" })).toBeEnabled();
+  });
+
+  it("updates route metadata, scroll position, and main-content focus", async () => {
+    const scrollTo = vi.fn();
+    window.scrollTo = scrollTo;
+    render(
+      <MemoryRouter>
+        <App />
+      </MemoryRouter>
+    );
+
+    fireEvent.click(screen.getByRole("link", { name: "产品能力" }));
+
+    await waitFor(() => {
+      expect(document.title).toBe("产品能力 | AIFlow");
+      expect(document.activeElement).toBe(
+        document.getElementById("main-content")
+      );
+    });
+    expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
   });
 });
 

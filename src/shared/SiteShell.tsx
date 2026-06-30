@@ -1,6 +1,7 @@
 import { Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { ProductLaunchButton } from "../product-bridge/ProductLaunchButton";
 
 export function SiteShell({ children }: { children: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -46,7 +47,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 {link.label}
               </NavLink>
             ))}
-            <a href="/docs">文档</a>
+            <Link to="/docs">文档</Link>
           </nav>
           <Link className="header-cta" to="/demo">
             开始体验
@@ -65,8 +66,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <p>企业 AI 应用构建与运营平台</p>
           </div>
           <div className="footer-links" aria-label="页脚导航">
-            <a href="http://127.0.0.1:5173">进入产品</a>
-            <a href="/docs">技术文档</a>
+            <ProductLaunchButton className="footer-product-button" />
+            <Link to="/docs">技术文档</Link>
             <Link to="/technology">技术架构</Link>
           </div>
           <p className="footer-meta">知识、流程与智能体，在同一平台持续运营。</p>

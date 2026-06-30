@@ -65,4 +65,30 @@ describe("marketing routes", () => {
       expect(screen.getByText(text)).toBeVisible();
     }
   });
+
+  it("provides a docs index and working capability documentation routes", () => {
+    const { unmount } = renderAt("/docs");
+
+    expect(screen.getByRole("heading", { name: "技术文档" })).toBeVisible();
+    expect(
+      screen.getByRole("link", { name: "企业知识库" })
+    ).toHaveAttribute("href", "/docs/capabilities/knowledge");
+
+    unmount();
+    renderAt("/docs/capabilities/workflow");
+
+    expect(screen.getByRole("heading", { name: "AI 工作流" })).toBeVisible();
+    expect(screen.getByRole("link", { name: "返回技术文档" })).toHaveAttribute(
+      "href",
+      "/docs"
+    );
+  });
+
+  it("uses client-side links for capability documentation", () => {
+    renderAt("/capabilities");
+
+    expect(
+      screen.getAllByRole("link", { name: "了解工作方式" })[0]
+    ).toHaveAttribute("href", "/docs/capabilities/knowledge");
+  });
 });
