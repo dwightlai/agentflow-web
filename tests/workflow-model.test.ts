@@ -13,7 +13,7 @@ describe("workflow model", () => {
   });
 
   it("rejects any reachable branch that cannot reach an end", () => {
-    const nodes = addWorkflowNode(enterpriseScenario.workflow.nodes, "knowledge");
+    const nodes = addWorkflowNode(enterpriseScenario.workflow.nodes, "knowledge", enterpriseScenario.workflow.nodes[2]);
     const deadEnd = [...enterpriseScenario.workflow.edges, { from: "classify", to: nodes[6].id }];
     expect(validateWorkflow(nodes, deadEnd)).toMatchObject({ valid: false });
   });
@@ -25,7 +25,7 @@ describe("workflow model", () => {
   });
 
   it("adds a supported node and edits key parameters", () => {
-    const added = addWorkflowNode(enterpriseScenario.workflow.nodes, "knowledge");
+    const added = addWorkflowNode(enterpriseScenario.workflow.nodes, "knowledge", enterpriseScenario.workflow.nodes[2]);
     expect(added).toHaveLength(7);
     const edited = updateWorkflowNode(added, added[6].id, { description: "检索政策库", temperature: 0.2 });
     expect(edited[6]).toMatchObject({ description: "检索政策库", temperature: 0.2 });
@@ -34,10 +34,22 @@ describe("workflow model", () => {
   it("builds a runnable recommended chain from all six node kinds", () => {
     let graph = { nodes: [], edges: [] } as typeof enterpriseScenario.workflow;
     for (const kind of ["start", "classifier", "knowledge", "model", "condition", "end"] as const) {
-      graph = addNodeToWorkflow(graph.nodes, graph.edges, kind);
+      graph = addNodeToWorkflow(
+        graph.nodes,
+        graph.edges,
+        kind,
+        enterpriseScenario.workflow.nodes.find((node) => node.kind === kind)!
+      );
     }
     expect(graph.nodes.map((node) => node.kind)).toEqual(["start", "classifier", "knowledge", "model", "condition", "end"]);
     expect(graph.edges).toHaveLength(5);
     expect(validateWorkflow(graph.nodes, graph.edges).valid).toBe(true);
+  });
+
+  it("refuses to synthesize user-facing copy when no node template is supplied", () => {
+    // @ts-expect-error Runtime guard protects non-TypeScript consumers.
+    expect(() => addWorkflowNode([], "knowledge")).toThrow(
+      "A localized node template is required"
+    );
   });
 });

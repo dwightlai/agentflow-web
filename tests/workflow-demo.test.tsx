@@ -1,6 +1,8 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { enterpriseScenario, failureScenario } from "../src/demo/demo-scenarios";
 import { WorkflowDemo } from "../src/demo/workflow/WorkflowDemo";
+import { getDemoScenarios } from "../src/demo/demo-scenarios";
+import i18n from "../src/i18n/i18n";
 
 const callbacks = { onStart: vi.fn(), onComplete: vi.fn(), onFail: vi.fn(), onNext: vi.fn() };
 
@@ -29,6 +31,20 @@ describe("WorkflowDemo", () => {
     expect(screen.getAllByTestId("workflow-edge")).toHaveLength(5);
     fireEvent.click(screen.getByRole("button", { name: "运行调试" }));
     expect(await screen.findByText("运行成功")).toBeVisible();
+  });
+
+  it("renders localized English labels for all six node kinds", async () => {
+    await i18n.changeLanguage("en");
+    const scenario = getDemoScenarios(i18n.getFixedT("en", "demo"))[0];
+    const { container } = render(<WorkflowDemo scenario={scenario} {...callbacks} />);
+
+    fireEvent.click(screen.getByRole("button", { name: "Apply recommended workflow" }));
+
+    expect(
+      Array.from(container.querySelectorAll(".workflow-node > small")).map(
+        (element) => element.textContent
+      )
+    ).toEqual(["Start", "Classifier", "Knowledge", "Model", "Condition", "End"]);
   });
 
   it("evolves node states, records failure, and retry reruns to success", async () => {

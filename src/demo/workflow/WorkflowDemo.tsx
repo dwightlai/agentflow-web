@@ -24,7 +24,9 @@ export function WorkflowDemo({ scenario, onStart, onComplete, onFail, onNext }: 
 
   function applyRecommended() { setNodes(scenario.workflow.nodes); setEdges(scenario.workflow.edges); setRecords({}); setResult("idle"); }
   function addNode(kind: WorkflowNode["kind"]) {
-    const next = addNodeToWorkflow(nodes, edges, kind, scenario.workflow.nodes.find((node) => node.kind === kind));
+    const template = scenario.workflow.nodes.find((node) => node.kind === kind);
+    if (!template) return;
+    const next = addNodeToWorkflow(nodes, edges, kind, template);
     setNodes(next.nodes); setEdges(next.edges); setRecords({}); setResult("idle");
   }
   async function run() {

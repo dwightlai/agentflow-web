@@ -46,23 +46,18 @@ export function validateWorkflow(nodes: WorkflowNode[], edges: WorkflowEdge[]) {
   const valid = starts.length === 1 && ends.length >= 1 && order.length === nodes.length &&
     !hasCycle && nodes.every((node) => canReachEnd.has(node.id)) &&
     ends.every((node) => order.includes(node.id)) && edges.length >= nodes.length - 1;
-  return { valid, message: valid ? "" : "流程必须从唯一开始节点连通到至少一个结束节点" };
+  return { valid, reason: valid ? null : "invalid-graph" as const };
 }
 
-export function addWorkflowNode(nodes: WorkflowNode[], kind: NodeKind, template?: WorkflowNode): WorkflowNode[] {
+export function addWorkflowNode(nodes: WorkflowNode[], kind: NodeKind, template: WorkflowNode): WorkflowNode[] {
+  if (!template) {
+    throw new Error("A localized node template is required");
+  }
   const id = `${kind}-${nodes.filter((node) => node.kind === kind).length + 1}`;
-  const labels: Record<NodeKind, string> = {
-    start: "开始", classifier: "问题分类", knowledge: "知识检索",
-    model: "大模型", condition: "条件判断", end: "结束"
-  };
-  return [...nodes, template ? { ...template, id } : {
-    id, kind, title: labels[kind],
-    description: "配置新节点", input: "上游输出", output: "节点输出", elapsed: 20,
-    ...(kind === "knowledge" ? { topK: 3 } : {}), ...(kind === "model" ? { temperature: 0.2 } : {})
-  }];
+  return [...nodes, { ...template, id, kind }];
 }
 
-export function addNodeToWorkflow(nodes: WorkflowNode[], edges: WorkflowEdge[], kind: NodeKind, template?: WorkflowNode) {
+export function addNodeToWorkflow(nodes: WorkflowNode[], edges: WorkflowEdge[], kind: NodeKind, template: WorkflowNode) {
   const nextNodes = addWorkflowNode(nodes, kind, template);
   const added = nextNodes[nextNodes.length - 1];
   if (!nodes.length) return { nodes: nextNodes, edges: [] };
