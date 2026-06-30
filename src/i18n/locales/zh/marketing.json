@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "defaultTitle": "Agent Flow | 企业 AI 应用平台",
+    "defaultDescription": "Agent Flow 帮助企业构建、编排并运营可靠的 AI 应用。",
+    "notFoundTitle": "页面未找到 | Agent Flow",
+    "routes": {
+      "home": "Agent Flow | 企业 AI 应用平台",
+      "capabilities": "产品能力 | Agent Flow",
+      "solutions": "解决方案 | Agent Flow",
+      "technology": "技术架构 | Agent Flow",
+      "demo": "演示中心 | Agent Flow",
+      "docs": "技术文档 | Agent Flow"
+    }
+  },
+  "home": {
+    "eyebrow": "企业 AI 应用平台",
+    "title": "构建可靠的 AI 应用"
+  },
+  "notFound": {
+    "title": "页面未找到"
+  }
+}

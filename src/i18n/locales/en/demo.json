@@ -1,0 +1,14 @@
+{
+  "center": {
+    "title": "Interactive demo",
+    "knowledge": "Knowledge",
+    "workflow": "Workflow",
+    "agent": "Agent"
+  },
+  "status": {
+    "idle": "Ready",
+    "running": "Running",
+    "complete": "Complete",
+    "failed": "Failed"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "defaultTitle": "Agent Flow | Enterprise AI Application Platform",
+    "defaultDescription": "Agent Flow helps enterprises build, orchestrate, and operate reliable AI applications.",
+    "notFoundTitle": "Page not found | Agent Flow",
+    "routes": {
+      "home": "Agent Flow | Enterprise AI Application Platform",
+      "capabilities": "Capabilities | Agent Flow",
+      "solutions": "Solutions | Agent Flow",
+      "technology": "Technology | Agent Flow",
+      "demo": "Demo Center | Agent Flow",
+      "docs": "Documentation | Agent Flow"
+    }
+  },
+  "home": {
+    "eyebrow": "Enterprise AI application platform",
+    "title": "Build reliable AI applications"
+  },
+  "notFound": {
+    "title": "Page not found"
+  }
+}

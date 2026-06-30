@@ -1,0 +1,14 @@
+{
+  "center": {
+    "title": "交互演示",
+    "knowledge": "知识库",
+    "workflow": "工作流",
+    "agent": "智能体"
+  },
+  "status": {
+    "idle": "就绪",
+    "running": "运行中",
+    "complete": "已完成",
+    "failed": "失败"
+  }
+}

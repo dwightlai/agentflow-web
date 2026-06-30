@@ -1,0 +1,21 @@
+{
+  "brand": "Agent Flow",
+  "language": {
+    "en": "English",
+    "zh": "Simplified Chinese"
+  },
+  "actions": {
+    "startDemo": "Start demo",
+    "openProduct": "Open product",
+    "retry": "Retry",
+    "reset": "Reset"
+  },
+  "navigation": {
+    "home": "Home",
+    "capabilities": "Capabilities",
+    "solutions": "Solutions",
+    "technology": "Technology",
+    "docs": "Docs",
+    "demo": "Demo"
+  }
+}
