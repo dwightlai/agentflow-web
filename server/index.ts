@@ -40,6 +40,6 @@ const isMainModule =
 
 if (isMainModule) {
   createApp().listen(port, () => {
-    console.log(`AIFlow website listening on http://127.0.0.1:${port}`);
+    console.log(`Agent Flow website listening on http://127.0.0.1:${port}`);
   });
 }

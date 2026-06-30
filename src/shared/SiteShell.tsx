@@ -19,9 +19,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
       </a>
       <header className="site-header">
         <div className="header-inner">
-          <Link className="brand" to="/" aria-label="AIFlow">
+          <Link className="brand" to="/" aria-label="Agent Flow">
             <span className="brand-mark" aria-hidden="true">A</span>
-            <span>AIFlow</span>
+            <span>Agent Flow</span>
           </Link>
           <button
             className="menu-toggle"
@@ -60,8 +60,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <footer className="site-footer">
         <div className="footer-inner">
           <div>
-            <Link className="footer-brand" to="/" aria-label="返回 AIFlow 首页">
-              AIFlow
+            <Link className="footer-brand" to="/" aria-label="返回 Agent Flow 首页">
+              Agent Flow
             </Link>
             <p>企业 AI 应用构建与运营平台</p>
           </div>

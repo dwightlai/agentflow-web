@@ -27,7 +27,7 @@ export function CapabilitiesPage() {
             {index < 3 ? (
               <ProductMedia
                 src={item.image}
-                alt={`AIFlow ${item.name}界面`}
+                alt={`Agent Flow ${item.name}界面`}
                 aspectRatio="16 / 10"
               />
             ) : (

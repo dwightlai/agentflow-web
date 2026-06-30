@@ -10,12 +10,12 @@ import { TechnologyPage } from "../pages/TechnologyPage";
 import { SiteShell } from "../shared/SiteShell";
 
 const routeTitles: Record<string, string> = {
-  "/": "AIFlow | 企业 AI 应用平台",
-  "/capabilities": "产品能力 | AIFlow",
-  "/solutions": "解决方案 | AIFlow",
-  "/technology": "技术架构 | AIFlow",
-  "/demo": "演示中心 | AIFlow",
-  "/docs": "技术文档 | AIFlow"
+  "/": "Agent Flow | 企业 AI 应用平台",
+  "/capabilities": "产品能力 | Agent Flow",
+  "/solutions": "解决方案 | Agent Flow",
+  "/technology": "技术架构 | Agent Flow",
+  "/demo": "演示中心 | Agent Flow",
+  "/docs": "技术文档 | Agent Flow"
 };
 
 function RouteExperience() {
@@ -25,8 +25,8 @@ function RouteExperience() {
     const capability = pathname.match(/^\/docs\/capabilities\/([^/]+)$/)?.[1];
     const capabilityName = capabilities.find((item) => item.slug === capability)?.name;
     document.title = capabilityName
-      ? `${capabilityName}文档 | AIFlow`
-      : routeTitles[pathname] ?? "页面未找到 | AIFlow";
+      ? `${capabilityName}文档 | Agent Flow`
+      : routeTitles[pathname] ?? "页面未找到 | Agent Flow";
     window.scrollTo(0, 0);
     document.getElementById("main-content")?.focus();
   }, [pathname]);

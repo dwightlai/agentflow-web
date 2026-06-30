@@ -9,7 +9,7 @@ export function HomePage() {
       <section className="home-hero">
         <div className="section-inner hero-grid">
           <div className="hero-copy">
-            <p className="hero-product">AIFlow</p>
+            <p className="hero-product">Agent Flow</p>
             <h1>构建并运营企业 AI 应用</h1>
             <p className="hero-lead">
               连接模型、企业知识与业务系统，通过工作流构建、发布和治理可信的业务智能体。
@@ -28,9 +28,9 @@ export function HomePage() {
               <div><dt>治理</dt><dd>权限 / 审计</dd></div>
             </dl>
           </div>
-          <div className="hero-product-view" aria-label="AIFlow 产品界面预览">
+          <div className="hero-product-view" aria-label="Agent Flow 产品界面预览">
             <div className="product-window">
-              <div className="window-bar"><span /><span /><span /><b>AIFlow / 工作流编排</b></div>
+              <div className="window-bar"><span /><span /><span /><b>Agent Flow / 工作流编排</b></div>
               <div className="window-body">
                 <aside><i /><i /><i /><i /></aside>
                 <div className="flow-canvas">
@@ -81,7 +81,7 @@ export function HomePage() {
           </div>
           <ProductMedia
             src="/media/dashboard.png"
-            alt="AIFlow 运营控制台"
+            alt="Agent Flow 运营控制台"
             caption="应用运行与资源概览"
             aspectRatio="16 / 9"
           />

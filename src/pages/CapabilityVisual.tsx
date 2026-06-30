@@ -17,7 +17,7 @@ export function CapabilityVisual({ type }: { type: keyof typeof labels }) {
     return <figure className="capability-visual visual-connectors" role="img" aria-label={labels[type]}>
       <div className="visual-node">业务系统<small>OA · 档案 · CRM</small></div>
       <div className="visual-flow"><span>REST</span><i /><span>EVENT</span></div>
-      <div className="visual-node accent">AIFlow API<small>鉴权 · 限流 · 审计</small></div>
+      <div className="visual-node accent">Agent Flow API<small>鉴权 · 限流 · 审计</small></div>
     </figure>;
   }
   if (type === "governance") {

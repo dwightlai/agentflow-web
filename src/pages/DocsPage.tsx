@@ -29,7 +29,7 @@ export function DocsPage() {
           <strong>{capability.proof}</strong>
           <ProductMedia
             src={capability.image}
-            alt={`AIFlow ${capability.name}界面`}
+            alt={`Agent Flow ${capability.name}界面`}
             aspectRatio="16 / 10"
           />
         </article>
@@ -42,7 +42,7 @@ export function DocsPage() {
       <header className="page-intro section-inner">
         <p className="eyebrow">DOCUMENTATION</p>
         <h1>技术文档</h1>
-        <p>浏览 AIFlow 平台能力、工作方式与关键操作入口。</p>
+        <p>浏览 Agent Flow 平台能力、工作方式与关键操作入口。</p>
       </header>
       <section className="section-inner capability-list">
         {capabilities.map((item) => (

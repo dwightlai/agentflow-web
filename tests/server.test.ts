@@ -13,7 +13,7 @@ beforeEach(async () => {
   directory = await mkdtemp(path.join(tmpdir(), "aiflow-server-"));
   await writeFile(
     path.join(directory, "index.html"),
-    "<!doctype html><title>AIFlow test</title>",
+    "<!doctype html><title>Agent Flow test</title>",
     "utf8"
   );
 
@@ -40,7 +40,7 @@ it("serves the SPA shell for HTML navigation requests", async () => {
   });
 
   expect(response.status).toBe(200);
-  expect(await response.text()).toContain("AIFlow test");
+  expect(await response.text()).toContain("Agent Flow test");
 });
 
 it("returns 404 for unknown API routes", async () => {

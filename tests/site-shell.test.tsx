@@ -31,7 +31,7 @@ describe("SiteShell", () => {
       "href",
       "/demo"
     );
-    expect(screen.getByRole("contentinfo")).toHaveTextContent("AIFlow");
+    expect(screen.getByRole("contentinfo")).toHaveTextContent("Agent Flow");
   });
 
   it("exposes an accessible mobile menu toggle", () => {
@@ -62,7 +62,7 @@ describe("SiteShell", () => {
     fireEvent.click(screen.getByRole("link", { name: "产品能力" }));
 
     await waitFor(() => {
-      expect(document.title).toBe("产品能力 | AIFlow");
+      expect(document.title).toBe("产品能力 | Agent Flow");
       expect(document.activeElement).toBe(
         document.getElementById("main-content")
       );
