@@ -4,6 +4,7 @@ import { Navigate, useLocation, useParams } from "react-router-dom";
 import i18n from "./i18n";
 import {
   detectLocale,
+  getInvalidLocaleFallback,
   isLocale,
   localizedPath,
   saveLocale,
@@ -91,7 +92,7 @@ export function LocaleBoundary({ children }: { children: ReactNode }) {
       <Navigate
         replace
         to={localizedPath(
-          detectLocale(),
+          getInvalidLocaleFallback(),
           location.pathname,
           location.search,
           location.hash

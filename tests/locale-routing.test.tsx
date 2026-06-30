@@ -84,6 +84,15 @@ describe("locale routing", () => {
     });
   });
 
+  it("falls back unsupported locales to English without a saved preference", async () => {
+    setBrowserLanguage("zh-CN");
+    renderAt("/fr/demo");
+
+    await waitFor(() => {
+      expect(screen.getByTestId("location")).toHaveTextContent("/en/demo");
+    });
+  });
+
   it("sets localized metadata, canonical, and language alternates", async () => {
     renderAt("/en/technology");
 

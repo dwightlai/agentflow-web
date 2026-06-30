@@ -35,6 +35,10 @@ export function detectLocale(): Locale {
   return window.navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en";
 }
 
+export function getInvalidLocaleFallback(): Locale {
+  return getSavedLocale() ?? "en";
+}
+
 export function saveLocale(locale: Locale): void {
   try {
     window.localStorage.setItem(LOCALE_STORAGE_KEY, locale);
