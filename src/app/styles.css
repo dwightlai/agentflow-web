@@ -294,7 +294,6 @@ button {
   padding-block: 68px 86px;
 }
 
-.hero-product,
 .eyebrow {
   margin: 0 0 18px;
   color: var(--brand);
@@ -302,10 +301,6 @@ button {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0;
-}
-
-.hero-product {
-  font-size: 20px;
 }
 
 .hero-copy h1 {
@@ -1154,11 +1149,6 @@ button {
   .hero-grid {
     gap: 12px;
     padding-block: 14px 8px;
-  }
-
-  .hero-copy .hero-product {
-    margin-bottom: 6px;
-    font-size: 17px;
   }
 
   .hero-lead {
