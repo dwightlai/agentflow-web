@@ -54,7 +54,7 @@ describe("SiteShell", () => {
     const scrollTo = vi.fn();
     window.scrollTo = scrollTo;
     render(
-      <MemoryRouter>
+      <MemoryRouter initialEntries={["/zh"]}>
         <App />
       </MemoryRouter>
     );

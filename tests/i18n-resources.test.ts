@@ -7,7 +7,9 @@ import zhDemo from "../src/i18n/locales/zh/demo.json";
 import zhErrors from "../src/i18n/locales/zh/errors.json";
 import zhMarketing from "../src/i18n/locales/zh/marketing.json";
 
-type TranslationTree = Record<string, string | TranslationTree>;
+interface TranslationTree {
+  [key: string]: string | TranslationTree;
+}
 
 function leafKeys(tree: TranslationTree, prefix = ""): string[] {
   return Object.entries(tree).flatMap(([key, value]) => {
