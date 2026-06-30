@@ -16,9 +16,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <a className="skip-link" href="#main-content">{t("shell.skip")}</a>
       <header className="site-header">
         <div className="header-inner">
-          <Link className="brand" to={path("/")} aria-label="Agent Flow">
+          <Link className="brand" to={path("/")} aria-label="AGI Flow">
             <span className="brand-mark" aria-hidden="true">A</span>
-            <span>Agent Flow</span>
+            <span>AGI Flow</span>
           </Link>
           <button
             className="menu-toggle"
@@ -47,7 +47,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
       <footer className="site-footer">
         <div className="footer-inner">
           <div>
-            <Link className="footer-brand" to={path("/")} aria-label={t("shell.homeLabel")}>Agent Flow</Link>
+            <Link className="footer-brand" to={path("/")} aria-label={t("shell.homeLabel")}>AGI Flow</Link>
             <p>{t("shell.tagline")}</p>
           </div>
           <div className="footer-links" aria-label={t("shell.footerNav")}>

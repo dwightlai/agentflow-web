@@ -1,20 +1,20 @@
 {
   "meta": {
-    "defaultTitle": "Agent Flow | 企业 AI 应用平台", "defaultDescription": "Agent Flow 帮助企业构建、编排并运营可靠的 AI 应用。", "notFoundTitle": "页面未找到 | Agent Flow",
-    "routes": { "home": "Agent Flow | 企业 AI 应用平台", "capabilities": "产品能力 | Agent Flow", "solutions": "解决方案 | Agent Flow", "technology": "技术架构 | Agent Flow", "demo": "演示中心 | Agent Flow", "docs": "技术文档 | Agent Flow" }
+    "defaultTitle": "AGI Flow | 企业 AI 应用平台", "defaultDescription": "AGI Flow 帮助企业构建、编排并运营可靠的 AI 应用。", "notFoundTitle": "页面未找到 | AGI Flow",
+    "routes": { "home": "AGI Flow | 企业 AI 应用平台", "capabilities": "产品能力 | AGI Flow", "solutions": "解决方案 | AGI Flow", "technology": "技术架构 | AGI Flow", "demo": "演示中心 | AGI Flow", "docs": "技术文档 | AGI Flow" }
   },
   "notFound": { "title": "页面未找到" },
   "home": {
     "title": "构建并运营企业 AI 应用", "lead": "连接模型、企业知识与业务系统，通过工作流构建、发布和治理可信的业务智能体。",
     "start": "开始演示", "viewCapabilities": "查看产品能力",
     "facts": [{ "label": "部署", "value": "私有化 / 信创" }, { "label": "接入", "value": "开放 API" }, { "label": "治理", "value": "权限 / 审计" }],
-    "previewLabel": "Agent Flow 产品界面预览", "previewTitle": "Agent Flow / 工作流编排",
+    "previewLabel": "AGI Flow 产品界面预览", "previewTitle": "AGI Flow / 工作流编排",
     "nodes": { "input": "问题输入", "received": "已接收", "retrieval": "知识检索", "citations": "3 条引用", "generation": "模型生成", "streaming": "流式输出", "success": "调试运行成功" },
     "continue": "继续查看平台能力", "foundationEyebrow": "PLATFORM FOUNDATION", "foundationTitle": "从知识资产到可运营应用",
     "proofEyebrow": "ONE OPERATING PLANE", "proofTitle": "统一管理构建、发布与运行", "proofText": "团队在同一平台维护知识、流程、智能体和模型，降低跨系统协作成本。",
-    "proofItems": ["资产可复用、版本可管理", "权限有边界、过程可审计"], "dashboardAlt": "Agent Flow 运营控制台", "dashboardCaption": "应用运行与资源概览"
+    "proofItems": ["资产可复用、版本可管理", "权限有边界、过程可审计"], "dashboardAlt": "AGI Flow 运营控制台", "dashboardCaption": "应用运行与资源概览"
   },
-  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "产品能力", "intro": "覆盖企业 AI 应用从资产准备、流程构建到发布运营的完整生命周期。", "learn": "了解工作方式", "mediaAlt": "Agent Flow {{name}}界面" },
+  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "产品能力", "intro": "覆盖企业 AI 应用从资产准备、流程构建到发布运营的完整生命周期。", "learn": "了解工作方式", "mediaAlt": "AGI Flow {{name}}界面" },
   "solutionsPage": { "eyebrow": "SOLUTIONS", "title": "解决方案", "intro": "以通用平台能力组合业务场景，在可控边界内让 AI 真正进入工作流程。", "caseEyebrow": "SECONDARY INDUSTRY CASE", "try": "体验通用能力" },
   "technologyPage": {
     "eyebrow": "TECHNOLOGY", "title": "技术架构", "intro": "面向企业环境设计的开放架构，在集成效率、部署自主性和安全治理之间取得平衡。",
@@ -22,7 +22,7 @@
     "trust": [{ "title": "私有化部署", "text": "运行在客户自有网络与基础设施中，支持国产化环境适配。" }, { "title": "授权与审计", "text": "租户、角色、资产多层授权，关键操作全程留痕。" }, { "title": "企业级集成", "text": "标准接口连接模型、数据源与既有业务应用。" }],
     "compliance": ["数据隔离", "访问控制", "运行可观测", "信创适配"]
   },
-  "docs": { "eyebrow": "DOCUMENTATION", "title": "技术文档", "intro": "浏览 Agent Flow 平台能力、工作方式与关键操作入口。", "guideEyebrow": "CAPABILITY GUIDE", "read": "阅读能力文档", "back": "返回技术文档", "notFound": "文档未找到" },
+  "docs": { "eyebrow": "DOCUMENTATION", "title": "技术文档", "intro": "浏览 AGI Flow 平台能力、工作方式与关键操作入口。", "guideEyebrow": "CAPABILITY GUIDE", "read": "阅读能力文档", "back": "返回技术文档", "notFound": "文档未找到" },
   "visuals": {
     "models": { "label": "模型路由与配额示意", "router": "智能路由", "detail": "成本 · 延迟 · 配额", "quota": "本月配额 68%" },
     "connectors": { "label": "连接器与开放接口示意", "source": "业务系统", "sourceDetail": "OA · 档案 · CRM", "apiDetail": "鉴权 · 限流 · 审计" },

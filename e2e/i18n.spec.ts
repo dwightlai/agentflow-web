@@ -5,7 +5,7 @@ test("switches locale while preserving path, query, and hash", async ({ page }) 
   await page.getByTestId("desktop-language-switcher").getByRole("link", { name: "English" }).click();
 
   await expect(page).toHaveURL(/\/en\/capabilities\?source=e2e#models$/);
-  await expect(page).toHaveTitle("Capabilities | Agent Flow");
+  await expect(page).toHaveTitle("Capabilities | AGI Flow");
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
 });
 

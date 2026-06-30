@@ -7,7 +7,7 @@ test("navigates through capabilities and documentation without broken links", as
   await page.getByRole("link", { name: "产品能力", exact: true }).click();
 
   await expect(page).toHaveURL(/\/zh\/capabilities$/);
-  await expect(page).toHaveTitle("产品能力 | Agent Flow");
+  await expect(page).toHaveTitle("产品能力 | AGI Flow");
   await expect(page.locator("#main-content")).toBeFocused();
 
   const mediaResponse = await page.request.get("/media/knowledge.png");

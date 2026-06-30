@@ -12,13 +12,13 @@ function renderAt(path: string) {
 }
 
 describe("marketing routes", () => {
-  it("positions Agent Flow as an enterprise AI application platform", () => {
+  it("positions AGI Flow as an enterprise AI application platform", () => {
     renderAt("/");
 
     expect(
       screen.getByRole("heading", { name: "构建并运营企业 AI 应用" })
     ).toBeVisible();
-    expect(screen.getByText("Agent Flow", { selector: ".hero-product" })).toBeVisible();
+    expect(screen.getByText("AGI Flow", { selector: ".hero-product" })).toBeVisible();
     expect(screen.getByRole("link", { name: "开始演示" })).toHaveAttribute(
       "href",
       "/zh/demo"

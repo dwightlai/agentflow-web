@@ -1,6 +1,6 @@
-# Agent Flow Product Website
+# AGI Flow Product Website
 
-Agent Flow 产品介绍与交互演示网站。独立 Demo 使用确定性本地数据，不依赖模型、向量库或真实产品环境。
+AGI Flow 产品介绍与交互演示网站。独立 Demo 使用确定性本地数据，不依赖模型、向量库或真实产品环境。
 
 ## 本地运行
 

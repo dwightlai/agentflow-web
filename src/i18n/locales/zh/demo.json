@@ -1,5 +1,5 @@
 {
-  "center": { "eyebrow": "Agent Flow 交互演示", "title": "从资料到业务智能体", "intro": "用一套企业制度场景，完成知识构建、流程编排和智能体发布。", "scenario": "演示场景", "reset": "重置完整演示", "stageNav": "演示阶段", "complete": "已完成", "locked": "完成上一阶段后解锁" },
+  "center": { "eyebrow": "AGI Flow 交互演示", "title": "从资料到业务智能体", "intro": "用一套企业制度场景，完成知识构建、流程编排和智能体发布。", "scenario": "演示场景", "reset": "重置完整演示", "stageNav": "演示阶段", "complete": "已完成", "locked": "完成上一阶段后解锁" },
   "stages": { "knowledge": { "label": "知识库", "detail": "解析与检索" }, "workflow": { "label": "工作流", "detail": "编排与调试" }, "agent": { "label": "智能体", "detail": "对话与发布" } },
   "nodeKinds": { "start": "开始", "classifier": "分类器", "knowledge": "知识库", "model": "模型", "condition": "条件", "end": "结束" },
   "knowledge": { "documentSelection": "文档选择", "select": "选择文档", "selectHelp": "勾选要加入临时知识库的企业制度。", "start": "开始解析", "parse": "解析与切片", "reset": "重置知识库步骤", "steps": ["读取文档", "生成知识切片", "建立检索索引"], "processing": "处理中...", "done": "完成", "waiting": "等待", "chunks": "已生成 {{count}} 个知识切片", "source": "第 {{page}} 页", "retrieveTitle": "提问与检索", "example": "示例问题", "choose": "选择示例问题", "retrieve": "检索答案", "relevance": "{{value}}% 相关", "next": "进入工作流演示", "pages": "{{count}} 页" },

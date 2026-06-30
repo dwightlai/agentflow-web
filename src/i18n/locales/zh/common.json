@@ -3,7 +3,7 @@
   "nav": { "capabilities": "产品能力", "solutions": "解决方案", "demo": "演示中心", "technology": "技术架构", "docs": "文档" },
   "shell": {
     "skip": "跳至主要内容", "openMenu": "打开主菜单", "closeMenu": "关闭主菜单",
-    "primaryNav": "主导航", "start": "开始体验", "homeLabel": "返回 Agent Flow 首页",
+    "primaryNav": "主导航", "start": "开始体验", "homeLabel": "返回 AGI Flow 首页",
     "tagline": "企业 AI 应用构建与运营平台", "footerNav": "页脚导航",
     "technicalDocs": "技术文档", "footerMeta": "知识、流程与智能体，在同一平台持续运营。"
   },

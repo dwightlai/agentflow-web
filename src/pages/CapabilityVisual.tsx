@@ -8,7 +8,7 @@ export function CapabilityVisual({ type }: { type: VisualType }) {
     <div className="visual-chips"><span>DeepSeek</span><span>Qwen</span><span>Ollama</span></div><div className="visual-router"><strong>{t("visuals.models.router")}</strong><small>{t("visuals.models.detail")}</small></div><div className="visual-meter"><i style={{ width: "68%" }} /><span>{t("visuals.models.quota")}</span></div>
   </figure>;
   if (type === "connectors") return <figure className="capability-visual visual-connectors" role="img" aria-label={t("visuals.connectors.label")}>
-    <div className="visual-node">{t("visuals.connectors.source")}<small>{t("visuals.connectors.sourceDetail")}</small></div><div className="visual-flow"><span>REST</span><i /><span>EVENT</span></div><div className="visual-node accent">Agent Flow API<small>{t("visuals.connectors.apiDetail")}</small></div>
+    <div className="visual-node">{t("visuals.connectors.source")}<small>{t("visuals.connectors.sourceDetail")}</small></div><div className="visual-flow"><span>REST</span><i /><span>EVENT</span></div><div className="visual-node accent">AGI Flow API<small>{t("visuals.connectors.apiDetail")}</small></div>
   </figure>;
   if (type === "governance") {
     const rows = t("visuals.governance.rows", { returnObjects: true }) as string[][];

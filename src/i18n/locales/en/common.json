@@ -3,7 +3,7 @@
   "nav": { "capabilities": "Capabilities", "solutions": "Solutions", "demo": "Demo center", "technology": "Technology", "docs": "Docs" },
   "shell": {
     "skip": "Skip to main content", "openMenu": "Open main menu", "closeMenu": "Close main menu",
-    "primaryNav": "Primary navigation", "start": "Start exploring", "homeLabel": "Return to the Agent Flow home page",
+    "primaryNav": "Primary navigation", "start": "Start exploring", "homeLabel": "Return to the AGI Flow home page",
     "tagline": "Enterprise AI application development and operations platform", "footerNav": "Footer navigation",
     "technicalDocs": "Technical documentation", "footerMeta": "Knowledge, workflows, and agents operated continuously on one platform."
   },

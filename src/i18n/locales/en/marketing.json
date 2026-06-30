@@ -1,24 +1,24 @@
 {
   "meta": {
-    "defaultTitle": "Agent Flow | Enterprise AI Application Platform",
-    "defaultDescription": "Agent Flow helps enterprises build, orchestrate, and operate reliable AI applications.",
-    "notFoundTitle": "Page not found | Agent Flow",
-    "routes": { "home": "Agent Flow | Enterprise AI Application Platform", "capabilities": "Capabilities | Agent Flow", "solutions": "Solutions | Agent Flow", "technology": "Technology | Agent Flow", "demo": "Demo Center | Agent Flow", "docs": "Documentation | Agent Flow" }
+    "defaultTitle": "AGI Flow | Enterprise AI Application Platform",
+    "defaultDescription": "AGI Flow helps enterprises build, orchestrate, and operate reliable AI applications.",
+    "notFoundTitle": "Page not found | AGI Flow",
+    "routes": { "home": "AGI Flow | Enterprise AI Application Platform", "capabilities": "Capabilities | AGI Flow", "solutions": "Solutions | AGI Flow", "technology": "Technology | AGI Flow", "demo": "Demo Center | AGI Flow", "docs": "Documentation | AGI Flow" }
   },
   "notFound": { "title": "Page not found" },
   "home": {
     "title": "Build and operate enterprise AI applications", "lead": "Connect models, enterprise knowledge, and business systems to build, publish, and govern trusted agents through workflows.",
     "start": "Start demo", "viewCapabilities": "Explore capabilities",
     "facts": [{ "label": "Deployment", "value": "Private / domestic stack" }, { "label": "Access", "value": "Open API" }, { "label": "Governance", "value": "Permissions / audit" }],
-    "previewLabel": "Agent Flow product interface preview", "previewTitle": "Agent Flow / Workflow orchestration",
+    "previewLabel": "AGI Flow product interface preview", "previewTitle": "AGI Flow / Workflow orchestration",
     "nodes": { "input": "Question input", "received": "Received", "retrieval": "Knowledge retrieval", "citations": "3 citations", "generation": "Model generation", "streaming": "Streaming", "success": "Debug run succeeded" },
     "continue": "Continue to platform capabilities", "foundationEyebrow": "PLATFORM FOUNDATION", "foundationTitle": "From knowledge assets to operational applications",
     "proofEyebrow": "ONE OPERATING PLANE", "proofTitle": "Manage building, publishing, and operations together",
     "proofText": "Teams maintain knowledge, workflows, agents, and models on one platform, reducing cross-system coordination.",
     "proofItems": ["Reusable assets with managed versions", "Bounded permissions with auditable activity"],
-    "dashboardAlt": "Agent Flow operations console", "dashboardCaption": "Application operations and resource overview"
+    "dashboardAlt": "AGI Flow operations console", "dashboardCaption": "Application operations and resource overview"
   },
-  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "Platform capabilities", "intro": "Cover the complete enterprise AI application lifecycle, from asset preparation and workflow building to publishing and operations.", "learn": "Learn how it works", "mediaAlt": "Agent Flow {{name}} interface" },
+  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "Platform capabilities", "intro": "Cover the complete enterprise AI application lifecycle, from asset preparation and workflow building to publishing and operations.", "learn": "Learn how it works", "mediaAlt": "AGI Flow {{name}} interface" },
   "solutionsPage": { "eyebrow": "SOLUTIONS", "title": "Solutions", "intro": "Combine general platform capabilities into business scenarios and bring AI into workflows within controlled boundaries.", "caseEyebrow": "SECONDARY INDUSTRY CASE", "try": "Explore general capabilities" },
   "technologyPage": {
     "eyebrow": "TECHNOLOGY", "title": "Technology", "intro": "An open architecture designed for enterprise environments, balancing integration speed, deployment autonomy, and security governance.",
@@ -26,7 +26,7 @@
     "trust": [{ "title": "Private deployment", "text": "Run within customer-owned networks and infrastructure, with support for domestic technology stacks." }, { "title": "Authorization and audit", "text": "Layered authorization for tenants, roles, and assets, with complete records of critical operations." }, { "title": "Enterprise integration", "text": "Standard interfaces connect models, data sources, and existing business applications." }],
     "compliance": ["Data isolation", "Access control", "Operational observability", "Domestic stack support"]
   },
-  "docs": { "eyebrow": "DOCUMENTATION", "title": "Technical documentation", "intro": "Explore Agent Flow platform capabilities, operating patterns, and key actions.", "guideEyebrow": "CAPABILITY GUIDE", "read": "Read capability guide", "back": "Back to documentation", "notFound": "Documentation not found" },
+  "docs": { "eyebrow": "DOCUMENTATION", "title": "Technical documentation", "intro": "Explore AGI Flow platform capabilities, operating patterns, and key actions.", "guideEyebrow": "CAPABILITY GUIDE", "read": "Read capability guide", "back": "Back to documentation", "notFound": "Documentation not found" },
   "visuals": {
     "models": { "label": "Model routing and quota diagram", "router": "Smart routing", "detail": "Cost · latency · quota", "quota": "Monthly quota 68%" },
     "connectors": { "label": "Connectors and open interfaces diagram", "source": "Business systems", "sourceDetail": "OA · records · CRM", "apiDetail": "Authentication · limits · audit" },

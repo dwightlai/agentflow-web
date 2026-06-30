@@ -98,11 +98,11 @@ describe("locale routing", () => {
 
     await waitFor(() => {
       expect(document.documentElement.lang).toBe("en");
-      expect(document.title).toBe("Technology | Agent Flow");
+      expect(document.title).toBe("Technology | AGI Flow");
       expect(
         document.querySelector<HTMLMetaElement>("meta[name='description']")?.content
       ).toBe(
-        "Agent Flow helps enterprises build, orchestrate, and operate reliable AI applications."
+        "AGI Flow helps enterprises build, orchestrate, and operate reliable AI applications."
       );
     });
 
@@ -124,7 +124,7 @@ describe("locale routing", () => {
 
     await waitFor(() => {
       expect(document.documentElement.lang).toBe("zh-CN");
-      expect(document.title).toBe("Agent Flow | 企业 AI 应用平台");
+      expect(document.title).toBe("AGI Flow | 企业 AI 应用平台");
     });
   });
 });
