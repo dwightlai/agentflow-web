@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { createProductBridge } from "./product-bridge";
 
-const port = Number(process.env.PORT ?? 4173);
+const port = Number(process.env.PORT ?? 4190);
 const rootDirectory = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
   ".."

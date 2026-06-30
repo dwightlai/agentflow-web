@@ -4,7 +4,7 @@ test("keeps the mobile hero intact and previews the next section", async ({
   page
 }) => {
   await page.setViewportSize({ width: 375, height: 667 });
-  await page.goto("/");
+  await page.goto("/zh");
 
   const hero = page.locator(".home-hero");
   const keyContent = [

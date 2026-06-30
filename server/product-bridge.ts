@@ -9,7 +9,7 @@ export type ProductBridgeConfig = {
 
 export function readProductBridgeConfig(): ProductBridgeConfig {
   return {
-    productUrl: process.env.AIFLOW_PRODUCT_URL ?? "http://127.0.0.1:5173",
+    productUrl: process.env.AIFLOW_PRODUCT_URL ?? "",
     username: process.env.AIFLOW_DEMO_USERNAME,
     password: process.env.AIFLOW_DEMO_PASSWORD,
     loginMode: "confirm"
