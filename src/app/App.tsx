@@ -10,8 +10,10 @@ import { HomePage } from "../pages/HomePage";
 import { SolutionsPage } from "../pages/SolutionsPage";
 import { TechnologyPage } from "../pages/TechnologyPage";
 import { SiteShell } from "../shared/SiteShell";
+import { useTranslation } from "react-i18next";
 
 function ContentRoutes() {
+  const { t } = useTranslation("marketing");
   return (
     <SiteShell>
       <Routes>
@@ -26,7 +28,7 @@ function ContentRoutes() {
           path="*"
           element={
             <section className="page-placeholder">
-              <h1>页面未找到</h1>
+              <h1>{t("notFound.title")}</h1>
             </section>
           }
         />

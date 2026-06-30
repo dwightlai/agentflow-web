@@ -1,22 +1,54 @@
 {
   "meta": {
-    "defaultTitle": "Agent Flow | 企业 AI 应用平台",
-    "defaultDescription": "Agent Flow 帮助企业构建、编排并运营可靠的 AI 应用。",
-    "notFoundTitle": "页面未找到 | Agent Flow",
-    "routes": {
-      "home": "Agent Flow | 企业 AI 应用平台",
-      "capabilities": "产品能力 | Agent Flow",
-      "solutions": "解决方案 | Agent Flow",
-      "technology": "技术架构 | Agent Flow",
-      "demo": "演示中心 | Agent Flow",
-      "docs": "技术文档 | Agent Flow"
-    }
+    "defaultTitle": "Agent Flow | 企业 AI 应用平台", "defaultDescription": "Agent Flow 帮助企业构建、编排并运营可靠的 AI 应用。", "notFoundTitle": "页面未找到 | Agent Flow",
+    "routes": { "home": "Agent Flow | 企业 AI 应用平台", "capabilities": "产品能力 | Agent Flow", "solutions": "解决方案 | Agent Flow", "technology": "技术架构 | Agent Flow", "demo": "演示中心 | Agent Flow", "docs": "技术文档 | Agent Flow" }
   },
+  "notFound": { "title": "页面未找到" },
   "home": {
-    "eyebrow": "企业 AI 应用平台",
-    "title": "构建可靠的 AI 应用"
+    "title": "构建并运营企业 AI 应用", "lead": "连接模型、企业知识与业务系统，通过工作流构建、发布和治理可信的业务智能体。",
+    "start": "开始演示", "viewCapabilities": "查看产品能力",
+    "facts": [{ "label": "部署", "value": "私有化 / 信创" }, { "label": "接入", "value": "开放 API" }, { "label": "治理", "value": "权限 / 审计" }],
+    "previewLabel": "Agent Flow 产品界面预览", "previewTitle": "Agent Flow / 工作流编排",
+    "nodes": { "input": "问题输入", "received": "已接收", "retrieval": "知识检索", "citations": "3 条引用", "generation": "模型生成", "streaming": "流式输出", "success": "调试运行成功" },
+    "continue": "继续查看平台能力", "foundationEyebrow": "PLATFORM FOUNDATION", "foundationTitle": "从知识资产到可运营应用",
+    "proofEyebrow": "ONE OPERATING PLANE", "proofTitle": "统一管理构建、发布与运行", "proofText": "团队在同一平台维护知识、流程、智能体和模型，降低跨系统协作成本。",
+    "proofItems": ["资产可复用、版本可管理", "权限有边界、过程可审计"], "dashboardAlt": "Agent Flow 运营控制台", "dashboardCaption": "应用运行与资源概览"
   },
-  "notFound": {
-    "title": "页面未找到"
+  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "产品能力", "intro": "覆盖企业 AI 应用从资产准备、流程构建到发布运营的完整生命周期。", "learn": "了解工作方式", "mediaAlt": "Agent Flow {{name}}界面" },
+  "solutionsPage": { "eyebrow": "SOLUTIONS", "title": "解决方案", "intro": "以通用平台能力组合业务场景，在可控边界内让 AI 真正进入工作流程。", "caseEyebrow": "SECONDARY INDUSTRY CASE", "try": "体验通用能力" },
+  "technologyPage": {
+    "eyebrow": "TECHNOLOGY", "title": "技术架构", "intro": "面向企业环境设计的开放架构，在集成效率、部署自主性和安全治理之间取得平衡。",
+    "stackTitle": "分层、开放、可替换", "stackText": "每一层都通过稳定边界协作，便于接入现有基础设施。",
+    "trust": [{ "title": "私有化部署", "text": "运行在客户自有网络与基础设施中，支持国产化环境适配。" }, { "title": "授权与审计", "text": "租户、角色、资产多层授权，关键操作全程留痕。" }, { "title": "企业级集成", "text": "标准接口连接模型、数据源与既有业务应用。" }],
+    "compliance": ["数据隔离", "访问控制", "运行可观测", "信创适配"]
+  },
+  "docs": { "eyebrow": "DOCUMENTATION", "title": "技术文档", "intro": "浏览 Agent Flow 平台能力、工作方式与关键操作入口。", "guideEyebrow": "CAPABILITY GUIDE", "read": "阅读能力文档", "back": "返回技术文档", "notFound": "文档未找到" },
+  "visuals": {
+    "models": { "label": "模型路由与配额示意", "router": "智能路由", "detail": "成本 · 延迟 · 配额", "quota": "本月配额 68%" },
+    "connectors": { "label": "连接器与开放接口示意", "source": "业务系统", "sourceDetail": "OA · 档案 · CRM", "apiDetail": "鉴权 · 限流 · 审计" },
+    "governance": { "label": "分级授权与审计示意", "rows": [["平台管理员", "全局策略"], ["组织 / 部门", "资产授权"], ["业务用户", "按需使用"]], "event": "授权变更已记录", "success": "成功" },
+    "operations": { "label": "运行指标与异常定位示意", "metrics": [["99.2%", "成功率"], ["1.28s", "平均耗时"], ["2", "待处理"]], "incident": "知识检索节点延迟升高", "located": "已定位" }
+  },
+  "content": {
+    "capabilities": [
+      { "slug": "knowledge", "name": "企业知识库", "summary": "将分散资料转化为可检索、可引用、可持续维护的 AI 资产。", "proof": "混合检索 · 文档切片 · 来源追踪", "image": "/media/knowledge.png", "index": "01" },
+      { "slug": "workflow", "name": "AI 工作流", "summary": "可视化编排模型、知识与业务接口，让每一步执行都透明。", "proof": "DAG 编排 · 版本发布 · 节点追踪", "image": "/media/workflow-designer.png", "index": "02" },
+      { "slug": "agents", "name": "业务智能体", "summary": "将平台资产发布为面向员工、客户和业务系统的 AI 应用。", "proof": "多轮会话 · 知识引用 · 工具调用", "image": "/media/chat-conversation.png", "index": "03" },
+      { "slug": "models", "name": "模型管理", "summary": "统一接入与调度多种模型，按业务要求管理参数、成本与配额。", "proof": "多模型路由 · 配额策略 · 调用观测", "image": "/media/dashboard.png", "index": "04" },
+      { "slug": "connectors", "name": "连接器与 API", "summary": "连接企业数据和业务系统，通过开放接口嵌入现有应用。", "proof": "连接器 · OpenAPI · Java Client", "image": "/media/dashboard.png", "index": "05" },
+      { "slug": "governance", "name": "治理与审计", "summary": "以租户、角色和资产权限控制使用边界，保留完整操作轨迹。", "proof": "分级授权 · 审计日志 · 数据隔离", "image": "/media/dashboard.png", "index": "06" },
+      { "slug": "operations", "name": "运行监控", "summary": "持续掌握应用运行质量、调用链路和资源使用情况。", "proof": "运行日志 · 指标看板 · 异常定位", "image": "/media/dashboard.png", "index": "07" }
+    ],
+    "solutions": [
+      { "name": "企业知识问答", "audience": "面向全员", "summary": "让制度、手册与项目资料成为有出处、可追溯的即时答案。", "outcome": "缩短查找时间，减少重复咨询" },
+      { "name": "业务流程自动化", "audience": "面向业务团队", "summary": "把分类、检索、生成与系统操作编排为可复用的智能流程。", "outcome": "统一执行标准，保留完整过程" },
+      { "name": "业务系统 AI 增强", "audience": "面向产品与研发", "summary": "通过开放 API 将 AI 能力嵌入客服、办公和核心业务系统。", "outcome": "复用平台资产，避免重复建设" },
+      { "name": "集团多租户运营", "audience": "面向平台运营者", "summary": "统一基础设施，同时为组织提供独立资产、权限和配额边界。", "outcome": "集中治理，分级运营" },
+      { "name": "档案智能编研", "audience": "行业案例", "summary": "辅助档案素材检索、来源核验与编研初稿生成，保留人工审核。", "outcome": "以平台通用能力支撑专业场景", "secondary": true }
+    ],
+    "technologyGroups": [
+      { "label": "体验层", "items": ["React / Vite", "响应式 Web", "前端嵌入"] }, { "label": "服务层", "items": ["Java / Spring", "工作流引擎", "模型适配"] },
+      { "label": "数据层", "items": ["PostgreSQL / 达梦", "向量检索", "对象存储"] }, { "label": "集成层", "items": ["OpenAPI", "Java Client", "业务连接器"] }
+    ]
   }
 }

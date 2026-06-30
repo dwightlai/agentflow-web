@@ -1,6 +1,8 @@
 import { FileText } from "lucide-react";
+import { useTranslation } from "react-i18next";
 import type { RetrievalChunk } from "../demo-types";
 
 export function CitationList({ citations }: { citations: RetrievalChunk[] }) {
-  return <div className="citation-list">{citations.map((item) => <article key={item.id}><FileText /><div><strong>{item.source}</strong><small>第 {item.page} 页 · {item.relevance}% 相关</small><p>{item.content}</p></div></article>)}</div>;
+  const { t } = useTranslation("demo");
+  return <div className="citation-list">{citations.map((item) => <article key={item.id}><FileText /><div><strong>{item.source}</strong><small>{t("agent.citation", {page:item.page,relevance:item.relevance})}</small><p>{item.content}</p></div></article>)}</div>;
 }

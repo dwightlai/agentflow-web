@@ -1,21 +1,11 @@
 {
-  "brand": "Agent Flow",
-  "language": {
-    "en": "English",
-    "zh": "Simplified Chinese"
+  "language": { "label": "Language", "zh": "简体中文", "en": "English" },
+  "nav": { "capabilities": "Capabilities", "solutions": "Solutions", "demo": "Demo center", "technology": "Technology", "docs": "Docs" },
+  "shell": {
+    "skip": "Skip to main content", "openMenu": "Open main menu", "closeMenu": "Close main menu",
+    "primaryNav": "Primary navigation", "start": "Start exploring", "homeLabel": "Return to the Agent Flow home page",
+    "tagline": "Enterprise AI application development and operations platform", "footerNav": "Footer navigation",
+    "technicalDocs": "Technical documentation", "footerMeta": "Knowledge, workflows, and agents operated continuously on one platform."
   },
-  "actions": {
-    "startDemo": "Start demo",
-    "openProduct": "Open product",
-    "retry": "Retry",
-    "reset": "Reset"
-  },
-  "navigation": {
-    "home": "Home",
-    "capabilities": "Capabilities",
-    "solutions": "Solutions",
-    "technology": "Technology",
-    "docs": "Docs",
-    "demo": "Demo"
-  }
+  "media": { "unavailable": "Product interface preview is temporarily unavailable" }
 }

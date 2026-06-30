@@ -3,8 +3,9 @@ import { MemoryRouter } from "react-router-dom";
 import { App } from "../src/app/App";
 
 function renderAt(path: string) {
+  const localized = path === "/" ? "/zh" : `/zh${path}`;
   return render(
-    <MemoryRouter initialEntries={[path]}>
+    <MemoryRouter initialEntries={[localized]}>
       <App />
     </MemoryRouter>
   );
@@ -20,7 +21,7 @@ describe("marketing routes", () => {
     expect(screen.getByText("Agent Flow", { selector: ".hero-product" })).toBeVisible();
     expect(screen.getByRole("link", { name: "开始演示" })).toHaveAttribute(
       "href",
-      "/demo"
+      "/zh/demo"
     );
   });
 
@@ -85,7 +86,7 @@ describe("marketing routes", () => {
     expect(screen.getByRole("heading", { name: "技术文档" })).toBeVisible();
     expect(
       screen.getByRole("link", { name: "企业知识库" })
-    ).toHaveAttribute("href", "/docs/capabilities/knowledge");
+    ).toHaveAttribute("href", "/zh/docs/capabilities/knowledge");
 
     unmount();
     renderAt("/docs/capabilities/workflow");
@@ -93,7 +94,7 @@ describe("marketing routes", () => {
     expect(screen.getByRole("heading", { name: "AI 工作流" })).toBeVisible();
     expect(screen.getByRole("link", { name: "返回技术文档" })).toHaveAttribute(
       "href",
-      "/docs"
+      "/zh/docs"
     );
   });
 
@@ -102,6 +103,6 @@ describe("marketing routes", () => {
 
     expect(
       screen.getAllByRole("link", { name: "了解工作方式" })[0]
-    ).toHaveAttribute("href", "/docs/capabilities/knowledge");
+    ).toHaveAttribute("href", "/zh/docs/capabilities/knowledge");
   });
 });

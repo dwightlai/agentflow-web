@@ -1,76 +1,61 @@
 import { Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
+import { useTranslation } from "react-i18next";
 import { Link, NavLink } from "react-router-dom";
+import { LanguageSwitcher, useLocalizedPath } from "../i18n/LanguageSwitcher";
 import { ProductLaunchButton } from "../product-bridge/ProductLaunchButton";
 
 export function SiteShell({ children }: { children: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const links = [
-    { to: "/capabilities", label: "产品能力" },
-    { to: "/solutions", label: "解决方案" },
-    { to: "/demo", label: "演示中心" },
-    { to: "/technology", label: "技术架构" }
-  ];
+  const { t } = useTranslation("common");
+  const path = useLocalizedPath();
+  const links = ["capabilities", "solutions", "demo", "technology"] as const;
 
   return (
     <div className="site">
-      <a className="skip-link" href="#main-content">
-        跳至主要内容
-      </a>
+      <a className="skip-link" href="#main-content">{t("shell.skip")}</a>
       <header className="site-header">
         <div className="header-inner">
-          <Link className="brand" to="/" aria-label="Agent Flow">
+          <Link className="brand" to={path("/")} aria-label="Agent Flow">
             <span className="brand-mark" aria-hidden="true">A</span>
             <span>Agent Flow</span>
           </Link>
           <button
             className="menu-toggle"
             type="button"
-            aria-label={menuOpen ? "关闭主菜单" : "打开主菜单"}
+            aria-label={t(menuOpen ? "shell.closeMenu" : "shell.openMenu")}
             aria-expanded={menuOpen}
             aria-controls="primary-navigation"
             onClick={() => setMenuOpen((open) => !open)}
           >
             {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </button>
-          <nav
-            id="primary-navigation"
-            className={`primary-nav${menuOpen ? " is-open" : ""}`}
-            aria-label="主导航"
-          >
+          <nav id="primary-navigation" className={`primary-nav${menuOpen ? " is-open" : ""}`} aria-label={t("shell.primaryNav")}>
             {links.map((link) => (
-              <NavLink
-                key={link.to}
-                to={link.to}
-                onClick={() => setMenuOpen(false)}
-              >
-                {link.label}
+              <NavLink key={link} to={path(`/${link}`)} onClick={() => setMenuOpen(false)}>
+                {t(`nav.${link}`)}
               </NavLink>
             ))}
-            <Link to="/docs">文档</Link>
+            <Link to={path("/docs")}>{t("nav.docs")}</Link>
+            <LanguageSwitcher variant="mobile" />
           </nav>
-          <Link className="header-cta" to="/demo">
-            开始体验
-          </Link>
+          <LanguageSwitcher variant="desktop" />
+          <Link className="header-cta" to={path("/demo")}>{t("shell.start")}</Link>
         </div>
       </header>
-      <main id="main-content" tabIndex={-1}>
-        {children}
-      </main>
+      <main id="main-content" tabIndex={-1}>{children}</main>
       <footer className="site-footer">
         <div className="footer-inner">
           <div>
-            <Link className="footer-brand" to="/" aria-label="返回 Agent Flow 首页">
-              Agent Flow
-            </Link>
-            <p>企业 AI 应用构建与运营平台</p>
+            <Link className="footer-brand" to={path("/")} aria-label={t("shell.homeLabel")}>Agent Flow</Link>
+            <p>{t("shell.tagline")}</p>
           </div>
-          <div className="footer-links" aria-label="页脚导航">
+          <div className="footer-links" aria-label={t("shell.footerNav")}>
             <ProductLaunchButton className="footer-product-button" />
-            <Link to="/docs">技术文档</Link>
-            <Link to="/technology">技术架构</Link>
+            <Link to={path("/docs")}>{t("shell.technicalDocs")}</Link>
+            <Link to={path("/technology")}>{t("nav.technology")}</Link>
           </div>
-          <p className="footer-meta">知识、流程与智能体，在同一平台持续运营。</p>
+          <p className="footer-meta">{t("shell.footerMeta")}</p>
         </div>
       </footer>
     </div>

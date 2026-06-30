@@ -7,14 +7,12 @@ import zhDemo from "../src/i18n/locales/zh/demo.json";
 import zhErrors from "../src/i18n/locales/zh/errors.json";
 import zhMarketing from "../src/i18n/locales/zh/marketing.json";
 
-interface TranslationTree {
-  [key: string]: string | TranslationTree;
-}
+type TranslationTree = Record<string, unknown> | unknown[];
 
 function leafKeys(tree: TranslationTree, prefix = ""): string[] {
   return Object.entries(tree).flatMap(([key, value]) => {
     const path = prefix ? `${prefix}.${key}` : key;
-    return typeof value === "string" ? [path] : leafKeys(value, path);
+    return typeof value === "string" ? [path] : leafKeys(value as TranslationTree, path);
   });
 }
 

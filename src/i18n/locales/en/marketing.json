@@ -3,20 +3,58 @@
     "defaultTitle": "Agent Flow | Enterprise AI Application Platform",
     "defaultDescription": "Agent Flow helps enterprises build, orchestrate, and operate reliable AI applications.",
     "notFoundTitle": "Page not found | Agent Flow",
-    "routes": {
-      "home": "Agent Flow | Enterprise AI Application Platform",
-      "capabilities": "Capabilities | Agent Flow",
-      "solutions": "Solutions | Agent Flow",
-      "technology": "Technology | Agent Flow",
-      "demo": "Demo Center | Agent Flow",
-      "docs": "Documentation | Agent Flow"
-    }
+    "routes": { "home": "Agent Flow | Enterprise AI Application Platform", "capabilities": "Capabilities | Agent Flow", "solutions": "Solutions | Agent Flow", "technology": "Technology | Agent Flow", "demo": "Demo Center | Agent Flow", "docs": "Documentation | Agent Flow" }
   },
+  "notFound": { "title": "Page not found" },
   "home": {
-    "eyebrow": "Enterprise AI application platform",
-    "title": "Build reliable AI applications"
+    "title": "Build and operate enterprise AI applications", "lead": "Connect models, enterprise knowledge, and business systems to build, publish, and govern trusted agents through workflows.",
+    "start": "Start demo", "viewCapabilities": "Explore capabilities",
+    "facts": [{ "label": "Deployment", "value": "Private / domestic stack" }, { "label": "Access", "value": "Open API" }, { "label": "Governance", "value": "Permissions / audit" }],
+    "previewLabel": "Agent Flow product interface preview", "previewTitle": "Agent Flow / Workflow orchestration",
+    "nodes": { "input": "Question input", "received": "Received", "retrieval": "Knowledge retrieval", "citations": "3 citations", "generation": "Model generation", "streaming": "Streaming", "success": "Debug run succeeded" },
+    "continue": "Continue to platform capabilities", "foundationEyebrow": "PLATFORM FOUNDATION", "foundationTitle": "From knowledge assets to operational applications",
+    "proofEyebrow": "ONE OPERATING PLANE", "proofTitle": "Manage building, publishing, and operations together",
+    "proofText": "Teams maintain knowledge, workflows, agents, and models on one platform, reducing cross-system coordination.",
+    "proofItems": ["Reusable assets with managed versions", "Bounded permissions with auditable activity"],
+    "dashboardAlt": "Agent Flow operations console", "dashboardCaption": "Application operations and resource overview"
   },
-  "notFound": {
-    "title": "Page not found"
+  "capabilitiesPage": { "eyebrow": "PLATFORM CAPABILITIES", "title": "Platform capabilities", "intro": "Cover the complete enterprise AI application lifecycle, from asset preparation and workflow building to publishing and operations.", "learn": "Learn how it works", "mediaAlt": "Agent Flow {{name}} interface" },
+  "solutionsPage": { "eyebrow": "SOLUTIONS", "title": "Solutions", "intro": "Combine general platform capabilities into business scenarios and bring AI into workflows within controlled boundaries.", "caseEyebrow": "SECONDARY INDUSTRY CASE", "try": "Explore general capabilities" },
+  "technologyPage": {
+    "eyebrow": "TECHNOLOGY", "title": "Technology", "intro": "An open architecture designed for enterprise environments, balancing integration speed, deployment autonomy, and security governance.",
+    "stackTitle": "Layered, open, replaceable", "stackText": "Each layer works through stable boundaries for easy integration with existing infrastructure.",
+    "trust": [{ "title": "Private deployment", "text": "Run within customer-owned networks and infrastructure, with support for domestic technology stacks." }, { "title": "Authorization and audit", "text": "Layered authorization for tenants, roles, and assets, with complete records of critical operations." }, { "title": "Enterprise integration", "text": "Standard interfaces connect models, data sources, and existing business applications." }],
+    "compliance": ["Data isolation", "Access control", "Operational observability", "Domestic stack support"]
+  },
+  "docs": { "eyebrow": "DOCUMENTATION", "title": "Technical documentation", "intro": "Explore Agent Flow platform capabilities, operating patterns, and key actions.", "guideEyebrow": "CAPABILITY GUIDE", "read": "Read capability guide", "back": "Back to documentation", "notFound": "Documentation not found" },
+  "visuals": {
+    "models": { "label": "Model routing and quota diagram", "router": "Smart routing", "detail": "Cost · latency · quota", "quota": "Monthly quota 68%" },
+    "connectors": { "label": "Connectors and open interfaces diagram", "source": "Business systems", "sourceDetail": "OA · records · CRM", "apiDetail": "Authentication · limits · audit" },
+    "governance": { "label": "Tiered authorization and audit diagram", "rows": [["Platform admin", "Global policy"], ["Organization / department", "Asset access"], ["Business user", "On-demand use"]], "event": "Permission change recorded", "success": "Success" },
+    "operations": { "label": "Operational metrics and incident diagram", "metrics": [["99.2%", "Success rate"], ["1.28s", "Average duration"], ["2", "Pending"]], "incident": "Knowledge retrieval node latency increased", "located": "Located" }
+  },
+  "content": {
+    "capabilities": [
+      { "slug": "knowledge", "name": "Enterprise knowledge base", "summary": "Turn distributed materials into searchable, citable, and maintainable AI assets.", "proof": "Hybrid retrieval · Document chunking · Source tracking", "image": "/media/knowledge.png", "index": "01" },
+      { "slug": "workflow", "name": "AI workflows", "summary": "Visually orchestrate models, knowledge, and business interfaces with transparent execution.", "proof": "DAG orchestration · Version publishing · Node tracing", "image": "/media/workflow-designer.png", "index": "02" },
+      { "slug": "agents", "name": "Business agents", "summary": "Publish platform assets as AI applications for employees, customers, and business systems.", "proof": "Multi-turn conversation · Knowledge citations · Tool calls", "image": "/media/chat-conversation.png", "index": "03" },
+      { "slug": "models", "name": "Model management", "summary": "Connect and schedule multiple models while managing parameters, cost, and quotas.", "proof": "Multi-model routing · Quota policy · Call observability", "image": "/media/dashboard.png", "index": "04" },
+      { "slug": "connectors", "name": "Connectors and APIs", "summary": "Connect enterprise data and systems through open interfaces embedded in existing applications.", "proof": "Connectors · OpenAPI · Java Client", "image": "/media/dashboard.png", "index": "05" },
+      { "slug": "governance", "name": "Governance and audit", "summary": "Control usage boundaries through tenants, roles, and asset permissions with complete audit trails.", "proof": "Tiered authorization · Audit logs · Data isolation", "image": "/media/dashboard.png", "index": "06" },
+      { "slug": "operations", "name": "Operations monitoring", "summary": "Continuously monitor application quality, call chains, and resource usage.", "proof": "Runtime logs · Metrics dashboards · Incident diagnosis", "image": "/media/dashboard.png", "index": "07" }
+    ],
+    "solutions": [
+      { "name": "Enterprise knowledge Q&A", "audience": "For every employee", "summary": "Turn policies, manuals, and project materials into instant answers with traceable sources.", "outcome": "Reduce search time and repeated inquiries" },
+      { "name": "Business process automation", "audience": "For business teams", "summary": "Orchestrate classification, retrieval, generation, and system actions into reusable intelligent workflows.", "outcome": "Standardize execution with a complete process record" },
+      { "name": "AI-enhanced business systems", "audience": "For product and engineering", "summary": "Embed AI capabilities in service, office, and core systems through open APIs.", "outcome": "Reuse platform assets and avoid duplicate development" },
+      { "name": "Multi-tenant group operations", "audience": "For platform operators", "summary": "Share infrastructure while giving organizations independent assets, permissions, and quota boundaries.", "outcome": "Centralized governance with distributed operations" },
+      { "name": "Intelligent archival research", "audience": "Industry case", "summary": "Assist archival retrieval, source verification, and first-draft research while retaining human review.", "outcome": "Support professional scenarios with general platform capabilities", "secondary": true }
+    ],
+    "technologyGroups": [
+      { "label": "Experience layer", "items": ["React / Vite", "Responsive web", "Frontend embedding"] },
+      { "label": "Service layer", "items": ["Java / Spring", "Workflow engine", "Model adapters"] },
+      { "label": "Data layer", "items": ["PostgreSQL / Dameng", "Vector retrieval", "Object storage"] },
+      { "label": "Integration layer", "items": ["OpenAPI", "Java Client", "Business connectors"] }
+    ]
   }
 }

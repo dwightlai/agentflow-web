@@ -1,5 +1,6 @@
 import { ImageOff } from "lucide-react";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
 type ProductMediaProps = {
   src: string;
@@ -15,6 +16,7 @@ export function ProductMedia({
   aspectRatio = "16 / 10"
 }: ProductMediaProps) {
   const [failed, setFailed] = useState(false);
+  const { t } = useTranslation("common");
 
   return (
     <figure className="product-media">
@@ -26,7 +28,7 @@ export function ProductMedia({
         {failed ? (
           <div className="media-fallback" role="status">
             <ImageOff aria-hidden="true" />
-            <span>产品界面预览暂不可用</span>
+            <span>{t("media.unavailable")}</span>
           </div>
         ) : (
           <img src={src} alt={alt} onError={() => setFailed(true)} />

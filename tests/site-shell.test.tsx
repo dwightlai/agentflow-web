@@ -6,7 +6,7 @@ import { SiteShell } from "../src/shared/SiteShell";
 
 function renderShell() {
   return render(
-    <MemoryRouter>
+    <MemoryRouter initialEntries={["/zh"]}>
       <SiteShell>
         <h1>页面内容</h1>
       </SiteShell>
@@ -29,7 +29,7 @@ describe("SiteShell", () => {
     );
     expect(screen.getAllByRole("link", { name: "开始体验" })[0]).toHaveAttribute(
       "href",
-      "/demo"
+      "/zh/demo"
     );
     expect(screen.getByRole("contentinfo")).toHaveTextContent("Agent Flow");
   });

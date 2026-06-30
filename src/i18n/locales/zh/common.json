@@ -1,21 +1,11 @@
 {
-  "brand": "Agent Flow",
-  "language": {
-    "en": "English",
-    "zh": "简体中文"
+  "language": { "label": "语言", "zh": "简体中文", "en": "English" },
+  "nav": { "capabilities": "产品能力", "solutions": "解决方案", "demo": "演示中心", "technology": "技术架构", "docs": "文档" },
+  "shell": {
+    "skip": "跳至主要内容", "openMenu": "打开主菜单", "closeMenu": "关闭主菜单",
+    "primaryNav": "主导航", "start": "开始体验", "homeLabel": "返回 Agent Flow 首页",
+    "tagline": "企业 AI 应用构建与运营平台", "footerNav": "页脚导航",
+    "technicalDocs": "技术文档", "footerMeta": "知识、流程与智能体，在同一平台持续运营。"
   },
-  "actions": {
-    "startDemo": "开始体验",
-    "openProduct": "进入产品",
-    "retry": "重试",
-    "reset": "重置"
-  },
-  "navigation": {
-    "home": "首页",
-    "capabilities": "产品能力",
-    "solutions": "解决方案",
-    "technology": "技术架构",
-    "docs": "技术文档",
-    "demo": "演示中心"
-  }
+  "media": { "unavailable": "产品界面预览暂不可用" }
 }
