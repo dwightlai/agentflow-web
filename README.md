@@ -18,7 +18,7 @@ npm run dev
 - `AIFLOW_API_URL`：真实产品 API 地址，预留给票据登录。
 - `AIFLOW_DEMO_USERNAME`：受限演示账号。
 - `AIFLOW_DEMO_PASSWORD`：仅保存在服务端环境变量，不返回浏览器。
-- `AIFLOW_LOGIN_MODE`：首版使用 `confirm`；产品提供一次性票据接口后可扩展为 `ticket`。
+- `AIFLOW_LOGIN_MODE`：首版固定使用 `confirm`；产品提供一次性票据接口后再扩展为 `ticket`。
 
 真实产品不可访问时，网站会显示降级提示，知识库、工作流和智能体三段独立演示仍然可用。请勿使用管理员账号作为公开演示账号；演示账号应限制破坏性操作，并定期重置数据。
 

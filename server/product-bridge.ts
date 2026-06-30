@@ -4,7 +4,7 @@ export type ProductBridgeConfig = {
   productUrl: string;
   username?: string;
   password?: string;
-  loginMode: "confirm" | "ticket";
+  loginMode: "confirm";
 };
 
 export function readProductBridgeConfig(): ProductBridgeConfig {
@@ -12,7 +12,7 @@ export function readProductBridgeConfig(): ProductBridgeConfig {
     productUrl: process.env.AIFLOW_PRODUCT_URL ?? "http://127.0.0.1:5173",
     username: process.env.AIFLOW_DEMO_USERNAME,
     password: process.env.AIFLOW_DEMO_PASSWORD,
-    loginMode: process.env.AIFLOW_LOGIN_MODE === "ticket" ? "ticket" : "confirm"
+    loginMode: "confirm"
   };
 }
 
