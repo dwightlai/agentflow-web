@@ -283,10 +283,7 @@ button {
   display: flex;
   align-items: center;
   overflow: hidden;
-  background:
-    linear-gradient(90deg, transparent 49.9%, var(--line) 50%, transparent 50.1%),
-    linear-gradient(var(--line) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 96px;
+  background: var(--paper);
 }
 
 .hero-grid {
@@ -347,18 +344,16 @@ button {
 
 .hero-facts {
   display: flex;
-  gap: 0;
+  column-gap: 32px;
   margin: 42px 0 0;
 }
 
 .hero-facts div {
-  min-width: 130px;
-  padding-right: 24px;
-  border-right: 1px solid var(--line);
+  min-width: 0;
 }
 
 .hero-facts div + div {
-  padding-left: 24px;
+  padding-left: 0;
 }
 
 .hero-facts dt {
@@ -1093,16 +1088,13 @@ button {
   .hero-facts {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    column-gap: 16px;
   }
 
   .hero-facts div,
   .hero-facts div + div {
     min-width: 0;
-    padding: 0 10px;
-  }
-
-  .hero-facts div:first-child {
-    padding-left: 0;
+    padding: 0;
   }
 
   .window-body {
