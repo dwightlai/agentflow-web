@@ -40,6 +40,19 @@ describe("marketing routes", () => {
     }
   });
 
+  it("uses a distinct semantic visual for every non-screenshot capability", () => {
+    renderAt("/capabilities");
+
+    for (const name of [
+      "模型路由与配额示意",
+      "连接器与开放接口示意",
+      "分级授权与审计示意",
+      "运行指标与异常定位示意"
+    ]) {
+      expect(screen.getByRole("img", { name })).toBeVisible();
+    }
+  });
+
   it("keeps smart research as a secondary solution case", () => {
     renderAt("/solutions");
 

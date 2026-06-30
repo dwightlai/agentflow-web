@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { capabilities } from "../content/site-content";
 import { ProductMedia } from "../shared/ProductMedia";
+import { CapabilityVisual } from "./CapabilityVisual";
 
 export function CapabilitiesPage() {
   return (
@@ -30,9 +31,7 @@ export function CapabilitiesPage() {
                 aspectRatio="16 / 10"
               />
             ) : (
-              <div className={`capability-diagram diagram-${item.slug}`} aria-hidden="true">
-                <span /><span /><span />
-              </div>
+              <CapabilityVisual type={item.slug as "models" | "connectors" | "governance" | "operations"} />
             )}
           </article>
         ))}
