@@ -30,7 +30,7 @@ describe("marketing localization", () => {
   it("renders Chinese docs and keeps every internal link in the current locale", async () => {
     renderAt("/zh/docs");
 
-    expect(await screen.findByRole("heading", { name: "技术文档" })).toBeVisible();
+    expect(await screen.findByRole("heading", { name: "使用与技术文档" })).toBeVisible();
     const links = screen.getAllByRole("link");
     const internalHrefs = links
       .filter((link) => !link.closest(".language-switcher"))
@@ -39,10 +39,7 @@ describe("marketing localization", () => {
 
     expect(internalHrefs.length).toBeGreaterThan(0);
     expect(internalHrefs.every((href) => href.startsWith("/zh"))).toBe(true);
-    expect(screen.getByRole("link", { name: "企业知识库" })).toHaveAttribute(
-      "href",
-      "/zh/docs/capabilities/knowledge"
-    );
+    expect(screen.getByRole("link", { name: "使用文档" })).toHaveAttribute("href", "/zh/docs/user-guide/quick-start");
   });
 
   it("switches locale from desktop while preserving path, query, and hash", async () => {

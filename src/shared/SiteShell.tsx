@@ -36,7 +36,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
                 {t(`nav.${link}`)}
               </NavLink>
             ))}
-            <Link to={path("/docs")}>{t("nav.docs")}</Link>
+            <NavLink to={path("/docs")} onClick={() => setMenuOpen(false)}>{t("nav.docs")}</NavLink>
             <LanguageSwitcher variant="mobile" />
           </nav>
           <LanguageSwitcher variant="desktop" />

@@ -15,10 +15,10 @@ test("navigates through capabilities and documentation without broken links", as
   expect(mediaResponse.headers()["content-type"]).toContain("image/png");
 
   await page.getByRole("link", { name: "了解工作方式" }).first().click();
-  await expect(page).toHaveURL(/\/zh\/docs\/capabilities\/knowledge$/);
-  await expect(page.getByRole("heading", { name: "企业知识库" })).toBeVisible();
+  await expect(page).toHaveURL(/\/zh\/docs\/user-guide\/knowledge-base$/);
+  await expect(page.getByRole("heading", { name: "知识库与检索验证", level: 1 })).toBeVisible();
 
-  await page.getByRole("link", { name: "返回技术文档" }).click();
+  await page.getByRole("link", { name: "返回文档中心" }).click();
   await expect(page).toHaveURL(/\/zh\/docs$/);
-  await expect(page.getByRole("heading", { name: "技术文档" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "使用与技术文档" })).toBeVisible();
 });
