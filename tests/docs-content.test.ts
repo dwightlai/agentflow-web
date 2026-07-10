@@ -17,6 +17,22 @@ describe("documentation content", () => {
     expect(en.map((collection) => collection.id)).toEqual(zh.map((collection) => collection.id));
     expect(en.map((collection) => collection.articles.map((article) => article.slug)))
       .toEqual(zh.map((collection) => collection.articles.map((article) => article.slug)));
+
+    for (let collectionIndex = 0; collectionIndex < zh.length; collectionIndex += 1) {
+      for (let articleIndex = 0; articleIndex < zh[collectionIndex].articles.length; articleIndex += 1) {
+        const zhArticle = zh[collectionIndex].articles[articleIndex];
+        const enArticle = en[collectionIndex].articles[articleIndex];
+        expect(zhArticle.sections.length).toBeGreaterThanOrEqual(2);
+        expect(enArticle.sections.map((section) => section.id))
+          .toEqual(zhArticle.sections.map((section) => section.id));
+        expect(new Set(zhArticle.sections.map((section) => section.id)).size)
+          .toBe(zhArticle.sections.length);
+        expect(zhArticle.sections.every((section) => section.blocks.length > 0)).toBe(true);
+        expect(enArticle.sections.every((section) => section.blocks.length > 0)).toBe(true);
+        expect(enArticle.verifiedAt).toBe(zhArticle.verifiedAt);
+        expect(enArticle.sourceLabels.length).toBe(zhArticle.sourceLabels.length);
+      }
+    }
   });
 
   it("looks up an article and builds ordered navigation", () => {
