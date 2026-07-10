@@ -5,7 +5,7 @@
     "skip": "Skip to main content", "openMenu": "Open main menu", "closeMenu": "Close main menu",
     "primaryNav": "Primary navigation", "start": "Start exploring", "homeLabel": "Return to the AGI Flow home page",
     "tagline": "Enterprise AI application development and operations platform", "footerNav": "Footer navigation",
-    "technicalDocs": "Technical documentation", "footerMeta": "Knowledge, workflows, and agents operated continuously on one platform."
+    "technicalDocs": "Technical documentation", "contactLabel": "Contact us", "contactEmail": "agiworkflow@126.com", "footerMeta": "Knowledge, workflows, and agents operated continuously on one platform."
   },
   "media": { "unavailable": "Product interface preview is temporarily unavailable" }
 }

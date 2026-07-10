@@ -910,6 +910,24 @@ button {
   color: var(--brand);
 }
 
+.footer-contact {
+  display: inline-grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 7px;
+  align-items: center;
+}
+
+.footer-contact svg {
+  grid-row: 1 / span 2;
+  width: 16px;
+}
+
+.footer-contact span:last-child {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
 .footer-meta {
   grid-column: 1 / -1;
   padding-top: 22px;

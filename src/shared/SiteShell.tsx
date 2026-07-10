@@ -1,4 +1,4 @@
-import { Menu, X } from "lucide-react";
+import { Mail, Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, NavLink } from "react-router-dom";
@@ -54,6 +54,11 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <ProductLaunchButton className="footer-product-button" />
             <Link to={path("/docs")}>{t("shell.technicalDocs")}</Link>
             <Link to={path("/technology")}>{t("nav.technology")}</Link>
+            <a className="footer-contact" href={`mailto:${t("shell.contactEmail")}`}>
+              <Mail aria-hidden="true" />
+              <span>{t("shell.contactLabel")}</span>
+              <span>{t("shell.contactEmail")}</span>
+            </a>
           </div>
           <p className="footer-meta">{t("shell.footerMeta")}</p>
         </div>
