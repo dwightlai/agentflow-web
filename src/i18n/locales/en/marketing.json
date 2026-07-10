@@ -26,7 +26,14 @@
     "trust": [{ "title": "Private deployment", "text": "Run within customer-owned networks and infrastructure, with support for domestic technology stacks." }, { "title": "Authorization and audit", "text": "Layered authorization for tenants, roles, and assets, with complete records of critical operations." }, { "title": "Enterprise integration", "text": "Standard interfaces connect models, data sources, and existing business applications." }],
     "compliance": ["Data isolation", "Access control", "Operational observability", "Domestic stack support"]
   },
-  "docs": { "eyebrow": "DOCUMENTATION", "title": "Technical documentation", "intro": "Explore AGI Flow platform capabilities, operating patterns, and key actions.", "guideEyebrow": "CAPABILITY GUIDE", "read": "Read capability guide", "back": "Back to documentation", "notFound": "Documentation not found" },
+  "docs": { "eyebrow": "DOCUMENTATION", "title": "Documentation center", "intro": "Understand AGI Flow through practical usage, technical implementation, and open interfaces.", "guideEyebrow": "CAPABILITY GUIDE", "read": "Read capability guide", "back": "Back to documentation", "notFound": "Documentation not found" },
+  "docsCenter": {
+    "eyebrow": "AGI FLOW DOCUMENTATION", "title": "User and technical documentation", "intro": "Verified against the current product source for business users, engineers, and implementation teams.",
+    "searchLabel": "Search documentation", "searchPlaceholder": "Search features, technology, or APIs", "results": "{{count}} results", "noResults": "No matching documentation", "clearSearch": "Clear search",
+    "startTitle": "Recommended starting point", "startText": "Configure models, knowledge, and a workflow to publish your first knowledge agent.", "startAction": "Read quick start",
+    "audienceTitle": "Read by role", "audiences": [{ "title": "Business and operations", "text": "Build knowledge, workflows, and agents" }, { "title": "Platform administrators", "text": "Manage identity, authorization, and audit" }, { "title": "Engineering and delivery", "text": "Understand architecture, deployment, and extension boundaries" }],
+    "browse": "Browse all articles", "openArticle": "Open document", "menu": "Documentation navigation", "closeMenu": "Close documentation navigation", "onThisPage": "On this page", "verified": "Verified against current source", "sources": "Sources", "previous": "Previous", "next": "Next", "backHome": "Back to documentation", "notFoundTitle": "Document not found", "notFoundText": "This link may have changed. Return to the documentation center and choose an available article.", "copy": "Copy code", "copied": "Copied"
+  },
   "visuals": {
     "models": { "label": "Model routing and quota diagram", "router": "Smart routing", "detail": "Cost · latency · quota", "quota": "Monthly quota 68%" },
     "connectors": { "label": "Connectors and open interfaces diagram", "source": "Business systems", "sourceDetail": "OA · records · CRM", "apiDetail": "Authentication · limits · audit" },

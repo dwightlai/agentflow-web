@@ -84,19 +84,16 @@ describe("marketing routes", () => {
   it("provides a docs index and working capability documentation routes", () => {
     const { unmount } = renderAt("/docs");
 
-    expect(screen.getByRole("heading", { name: "技术文档" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: "使用与技术文档" })).toBeVisible();
     expect(
-      screen.getByRole("link", { name: "企业知识库" })
-    ).toHaveAttribute("href", "/zh/docs/capabilities/knowledge");
+      screen.getByRole("link", { name: "使用文档" })
+    ).toHaveAttribute("href", "/zh/docs/user-guide/quick-start");
 
     unmount();
-    renderAt("/docs/capabilities/workflow");
+    renderAt("/docs/user-guide/workflow-building");
 
-    expect(screen.getByRole("heading", { name: "AI 工作流" })).toBeVisible();
-    expect(screen.getByRole("link", { name: "返回技术文档" })).toHaveAttribute(
-      "href",
-      "/zh/docs"
-    );
+    expect(screen.getByRole("heading", { name: "工作流创建、调试与发布", level: 1 })).toBeVisible();
+    expect(screen.getByRole("link", { name: "返回文档中心" })).toHaveAttribute("href", "/zh/docs");
   });
 
   it("uses client-side links for capability documentation", () => {

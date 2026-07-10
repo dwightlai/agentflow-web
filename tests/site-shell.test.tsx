@@ -32,6 +32,10 @@ describe("SiteShell", () => {
       "/zh/demo"
     );
     expect(screen.getByRole("contentinfo")).toHaveTextContent("AGI Flow");
+    expect(screen.getByRole("link", { name: /联系我们 agiworkflow@126.com/ })).toHaveAttribute(
+      "href",
+      "mailto:agiworkflow@126.com"
+    );
   });
 
   it("exposes an accessible mobile menu toggle", () => {
