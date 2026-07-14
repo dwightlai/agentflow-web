@@ -9,7 +9,7 @@ function occurrences(value: string) {
 
 it("loads Umami Cloud and Microsoft Clarity exactly once", () => {
   expect(occurrences("https://cloud.umami.is/script.js")).toBe(1);
-  expect(occurrences("8e49880e-4673-46fe-97b6-59196c803482")).toBe(1);
+  expect(occurrences("c05ed66f-1ec9-43c3-873b-f8d622f7f8f0")).toBe(1);
   expect(occurrences("https://www.clarity.ms/tag/")).toBe(1);
-  expect(occurrences("xffvqpx2ms")).toBe(1);
+  expect(occurrences("xih9byjb76")).toBe(1);
 });
